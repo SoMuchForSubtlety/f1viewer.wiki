@@ -1,4 +1,4 @@
-If your favourite player is not included feel free to open an issue. Please include a working command.
+If your favourite player is not included feel free to open an issue.
 
 #### MPV (recommended for Windows)
 [website](https://mpv.io/)  
