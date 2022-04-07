@@ -12,6 +12,6 @@
 * right-click **POST** `by-password` and select "copy response"
 
 ![image](https://user-images.githubusercontent.com/15961647/162287723-76fee9af-40d0-4e3f-82fe-eb6787f3ed42.png)
-* paste the response into the "token" field in f1viewer and log in (you can leave email and password blank)
+* paste the response into the "token" field in f1viewer (press <kbd>tab</kbd> until it is selected) and log in (you can leave email and password blank)
  
   
